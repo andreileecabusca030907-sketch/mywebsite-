@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <link rel="icon" type="image.jpg" href="kaneki.jpg"> 
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="CABUSCA.CSS">
+</head>
+<body>
+
+
+ <button onclick="toggleMusic()" class="music-btn">🎵</button>
+<script>
+const music = document.getElementById("bg-music");
+
+function toggleMusic() {
+    if (music.paused) {
+        music.play();
+    } else {
+        music.pause();
+    }
+}
+</script>
+
+
+<audio id="bg-music" loop>
+    <source src="Consume..mp3" type="audio/mpeg">
+</audio>
+
+<script>
+window.addEventListener("click", function() {
+    document.getElementById("bg-music").play();
+}, { once: true });
+</script>
+
+
+
+
+
+    <!-- Animated Background -->
+    <div class="bg-animation"></div>
+    <div class="stars" id="stars"></div>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="nav-container">
+            <a href="#welcome" class="logo">PORTFOLIO</a>
+            <ul class="nav-links">
+                <li><a href="#welcome">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#hobbies">Hobbies</a></li>
+                <li><a href="#goals">Goals</a></li>
+                <li><a href="#movies">Movies</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Welcome Section -->
+    
+    <section id="welcome">
+        <div class="welcome-content">
+            <h1>Welcome to My Portfolio</h1>
+             <link rel="icon" type="image.jpg" href="me1.jpg"> 
+            <p class="tagline"></p>
+            <p style="margin-top: 2rem; font-size: 1.1rem; color: #aaa; max-width: 600px;">
+            Progress isn't about speed, it's about consistenncy. if you keep moving,
+            if you keep swimming, you'll reach the shore that's meant for you
+            </p>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+    <h2>About Me</h2>
+
+    <div class="about-container">
+
+        <div class="about-image-container">
+            <img src="and.jpg" alt="My Photo" class="about-photo">
+            <a href="https://www.facebook.com/share/1DofvUVrKB/" target="_blank"><i class="fab fa-facebook-f"></i></a>
+        </div>
+
+        <div class="about-text">
+            <p>
+                Hello! I'm Andrei, a passionate individual who enjoys learning new things 
+                and exploring the world of technology and creativity.
+            </p>
+
+            <p>
+                I like building websites, discovering new ideas, and improving my skills 
+                every day. I believe that learning never stops and every experience 
+                helps me grow as a person.
+            </p>
+
+            <p>
+                In my free time I enjoy gaming, watching movies, listening to music, 
+                and spending time with friends and family.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+    <!-- Hobbies Section -->
+    <section id="hobbies">
+        <h2>My Hobbies</h2>
+        <div class="hobbies-grid">
+            <div class="hobby-card fade-in">
+                <div class="hobby-img-container">
+                    <img src="ml.jpg" alt="Gaming" class="hobby-image">
+                    <div class="hobby-overlay">
+                        <i class="fas fa-gamepad"></i>
+                    </div>
+                </div>
+                <div class="hobby-content">
+                    <h3>Gaming</h3>
+                    <p>Exploring virtual worlds and competing in online adventures. Gaming sharpens my strategic thinking and reflexes.</p>
+                </div>
+            </div>
+            <div class="hobby-card fade-in">
+                <div class="hobby-img-container">
+                    <img src="music.jpg" alt="Music" class="hobby-image">
+                    <div class="hobby-overlay">
+                        <i class="fas fa-music"></i>
+                    </div>
+                </div>
+                <div class="hobby-content">
+                    <h3>Music</h3>
+                    <p>Creating and listening to melodies that move the soul. Music is my escape and inspiration.</p>
+                </div>
+            </div>
+            <div class="hobby-card fade-in">
+                <div class="hobby-img-container">
+                    <img src="travel.jpg" alt="Travel" class="hobby-image">
+                    <div class="hobby-overlay">
+                        <i class="fas fa-plane"></i>
+                    </div>
+                </div>
+                <div class="hobby-content">
+                    <h3>Travel</h3>
+                    <p>Discovering new cultures, cuisines, and landscapes. Travel broadens my perspective on life.</p>
+                </div>
+            </div>
+            <div class="hobby-card fade-in">
+                <div class="hobby-img-container">
+                    <img src="coding.jpg" alt="Coding" class="hobby-image">
+                    <div class="hobby-overlay">
+                        <i class="fas fa-code"></i>
+                    </div>
+                </div>
+                <div class="hobby-content">
+                    <h3>Coding</h3>
+                    <p>Building digital solutions and bringing ideas to life through code. My creative outlet.</p>
+                </div>
+            </div>
+            <div class="hobby-card fade-in">
+                <div class="hobby-img-container">
+                    <img src="me3.jpg" alt="Reading" class="hobby-image">
+                    <div class="hobby-overlay">
+                        <i class="fas fa-book"></i>
+                    </div>
+                </div>
+                <div class="hobby-content">
+                    <h3>Reading</h3>
+                    <p>Diving into books that transport me to different worlds and expand my knowledge.</p>
+                </div>
+            </div>
+            <div class="hobby-card fade-in">
+                <div class="hobby-img-container">
+                    <img src="Rose in Mouth.jpg" alt="Fitness" class="hobby-image">
+                    <div class="hobby-overlay">
+                        <i class="fas fa-dumbbell"></i>
+                    </div>
+                </div>
+                <div class="hobby-content">
+                    <h3>Fitness</h3>
+                    <p>Staying active and healthy through regular exercise. Fitness keeps my mind and body strong.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Goals Section -->
+
+    <section id="goals">
+        <h2>My Goals</h2>
+        <div class="goals-container">
+            <div class="goal-item fade-in">
+                <div class="goal-image">
+                    <img src="grad.jpg" alt="Professional">
+                </div>
+                <div class="goal-content">
+                    <h3><i class="fas fa-rocket"></i> Professional Excellence</h3>
+                    <p>To become a leading expert in my field, continuously improving my skills and contributing to innovative projects that make a difference in people's lives.</p>
+                </div>
+            </div>
+            <div class="goal-item fade-in">
+                <div class="goal-image">
+                    <img src="travel.jpg" alt="Global">
+                </div>
+                <div class="goal-content">
+                    <h3><i class="fas fa-globe"></i> Global Impact</h3>
+                    <p>To travel the world, experience diverse cultures, and use my knowledge to help communities grow and thrive globally.</p>
+                </div>
+            </div>
+            <div class="goal-item fade-in">
+                <div class="goal-image">
+                    <img src="COSPLAY.jpg" alt="Personal">
+                </div>
+                <div class="goal-content">
+                    <h3><i class="fas fa-heart"></i> Personal Growth</h3>
+                    <p>To maintain a healthy work-life balance, nurture meaningful relationships, and develop both mentally and physically every single day.</p>
+                </div>
+            </div>
+            <div class="goal-item fade-in">
+                <div class="goal-image">
+                    <img src="me1.jpg" alt="Innovation">
+                </div>
+                <div class="goal-content">
+                    <h3><i class="fas fa-lightbulb"></i> Creative Innovation</h3>
+                    <p>To launch my own creative projects and startups that solve real-world problems while pushing the boundaries of what's possible.</p>
+                </div>
+            </div>
+            <div class="goal-item fade-in">
+                <div class="goal-image">
+                    <img src="me2.jpg" alt="Learning">
+                </div>
+                <div class="goal-content">
+                    <h3><i class="fas fa-graduation-cap"></i> Lifelong Learning</h3>
+                    <p>To never stop learning - mastering new technologies, languages, and skills that keep me ahead in this rapidly evolving world.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Movies Section -->
+    <section id="movies">
+        <h2>My Favorite Movies</h2>
+        <div class="movies-grid three-movies">
+            <a href="https://youtu.be/O5QO9vX1sKQ" target="_blank" class="movie-card fade-in">
+                <div class="movie-img-container">
+                    <img src="cid.jpg" alt="The Eminence in Shadow" class="movie-poster">
+                    <div class="movie-overlay">
+                        <i class="fas fa-external-link-alt"></i>
+                        <span>Watch Now</span>
+                    </div>
+                </div>
+                <div class="movie-info">
+                    <h3>The Eminence in Shadow</h3>
+                </div>
+            </a>
+            <a href="https://youtu.be/UhwHbSi4Z58?list=RDUhwHbSi4Z58" target="_blank" class="movie-card fade-in">
+                <div class="movie-img-container">
+                    <img src="kaneki.jpg" alt="Tokyo Ghoul" class="movie-poster">
+                    <div class="movie-overlay">
+                        <i class="fas fa-external-link-alt"></i>
+                        <span>Watch Now</span>
+                    </div>
+                </div>
+                <div class="movie-info">
+                    <h3>Tokyo Ghoul</h3>
+                </div>
+            </a>
+            <a href="https://youtu.be/x7uLutVRBfI" target="_blank" class="movie-card fade-in">
+                <div class="movie-img-container">
+                    <img src="𝗢𝗯𝗮𝗻𝗮𝗶 𝗜𝗴𝘂𝗿𝗼 ✩.jpg" alt="Demon Slayer" class="movie-poster">
+                    <div class="movie-overlay">
+                        <i class="fas fa-external-link-alt"></i>
+                        <span>Watch Now</span>
+                    </div>
+                </div>
+                <div class="movie-info">
+                    <h3>Demon Slayer</h3>
+                </div>
+            </a>
+
+
+               <a href="https://youtu.be/MPfZhgLiK6w" target="_blank" class="movie-card fade-in">
+                <div class="movie-img-container">
+                    <img src="Gojo Satoru Icon.jpg" alt="Tokyo Ghoul" class="movie-poster">
+                    <div class="movie-overlay">
+                        <i class="fas fa-external-link-alt"></i>
+                        <span>Watch Now</span>
+                    </div>
+                </div>
+                <div class="movie-info">
+                    <h3>Jujutsu Kaisen</h3>
+                </div>
+            </a>
+
+
+                <a href="https://youtu.be/kF4KuvjdHQg" target="_blank" class="movie-card fade-in">
+                <div class="movie-img-container">
+                    <img src="🌸 ꒱ Frieren.jpg" alt="Tokyo Ghoul" class="movie-poster">
+                    <div class="movie-overlay">
+                        <i class="fas fa-external-link-alt"></i>
+                        <span>Watch Now</span>
+                    </div>
+                </div>
+                <div class="movie-info">
+                    <h3>Frieren: Beyond Journey's End</h3>
+                </div>
+            </a>
+
+
+                <a href="https://youtu.be/byJ7pxxhaDY" target="_blank" class="movie-card fade-in">
+                <div class="movie-img-container">
+                    <img src="Solo Leveling _ Sung Jinwoo _ Icon.jpg" alt="Tokyo Ghoul" class="movie-poster">
+                    <div class="movie-overlay">
+                        <i class="fas fa-external-link-alt"></i>
+                        <span>Watch Now</span>
+                    </div>
+                </div>
+                <div class="movie-info">
+                    <h3>Solo Leveling</h3>
+                </div>
+            </a>
+
+                <a href="https://youtu.be/tAzAhDNdehs" target="_blank" class="movie-card fade-in">
+                <div class="movie-img-container">
+                    <img src="Denji.jpg" alt="Tokyo Ghoul" class="movie-poster">
+                    <div class="movie-overlay">
+                        <i class="fas fa-external-link-alt"></i>
+                        <span>Watch Now</span>
+                    </div>
+                </div>
+                <div class="movie-info">
+                    <h3>Chainsaw Man</h3>
+                </div>
+            </a>
+
+
+            <a href="https://youtu.be/j_0eK6R7fm8" target="_blank" class="movie-card fade-in">
+                <div class="movie-img-container">
+                    <img src="tougen anki.jpg" alt="Tokyo Ghoul" class="movie-poster">
+                    <div class="movie-overlay">
+                        <i class="fas fa-external-link-alt"></i>
+                        <span>Watch Now</span>
+                    </div>
+                </div>
+                <div class="movie-info">
+                    <h3>Tougen Anki</h3>
+                </div>
+            </a>
+
+
+            <a href="https://youtu.be/3xNH23QkNpk" target="_blank" class="movie-card fade-in">
+                <div class="movie-img-container">
+                    <img src="Mikasa.jpg" alt="Tokyo Ghoul" class="movie-poster">
+                    <div class="movie-overlay">
+                        <i class="fas fa-external-link-alt"></i>
+                        <span>Watch Now</span>
+                    </div>
+                </div>
+                <div class="movie-info">
+                    <h3>Attack on Titan</h3>
+                </div>
+            </a>
+
+            
+            <a href="https://youtu.be/isiV3tYW3IM" target="_blank" class="movie-card fade-in">
+                <div class="movie-img-container">
+                    <img src="Darling in the franxx.jpg" alt="Tokyo Ghoul" class="movie-poster">
+                    <div class="movie-overlay">
+                        <i class="fas fa-external-link-alt"></i>
+                        <span>Watch Now</span>
+                    </div>
+                </div>
+                <div class="movie-info">
+                    <h3>Darling in the Franxx</h3>
+                </div>
+            </a>
+
+            <a href="https://youtu.be/R9eG8sJvaf8" target="_blank" class="movie-card fade-in">
+                <div class="movie-img-container">
+                    <img src="oikawa.jpg" alt="Tokyo Ghoul" class="movie-poster">
+                    <div class="movie-overlay">
+                        <i class="fas fa-external-link-alt"></i>
+                        <span>Watch Now</span>
+                    </div>
+                </div>
+                <div class="movie-info">
+                    <h3>Haikyuu</h3>
+                </div>
+            </a>
+
+
+            <a href="https://youtu.be/1FcVJxxPWh4" target="_blank" class="movie-card fade-in">
+                <div class="movie-img-container">
+                    <img src="Kaoruko Waguri.jpg" alt="Tokyo Ghoul" class="movie-poster">
+                    <div class="movie-overlay">
+                        <i class="fas fa-external-link-alt"></i>
+                        <span>Watch Now</span>
+                    </div>
+                </div>
+                <div class="movie-info">
+                    <h3>The Fragrant Flower Blooms With Dignity</h3>
+                </div>
+            </a>
+
+
+            <a href="https://youtu.be/7KnLE6ATZS0" target="_blank" class="movie-card fade-in">
+                <div class="movie-img-container">
+                    <img src="hell para.jpg" alt="Tokyo Ghoul" class="movie-poster">
+                    <div class="movie-overlay">
+                        <i class="fas fa-external-link-alt"></i>
+                        <span>Watch Now</span>
+                    </div>
+                </div>
+                <div class="movie-info">
+                    <h3>Hell Paradise</h3>
+                </div>
+            </a>
+            
+            <a href="https://youtu.be/N5FVCA6OdCM" target="_blank" class="movie-card fade-in">
+                <div class="movie-img-container">
+                    <img src="manjiro sano _ mikey.jpg" alt="Tokyo Ghoul" class="movie-poster">
+                    <div class="movie-overlay">
+                        <i class="fas fa-external-link-alt"></i>
+                        <span>Watch Now</span>
+                    </div>
+                </div>
+                <div class="movie-info">
+                    <h3>Tokyo Revengers</h3>
+                </div>
+            </a>
+
+
+            <a href="https://youtu.be/TPMfqN5Uo4E" target="_blank" class="movie-card fade-in">
+                <div class="movie-img-container">
+                    <img src="marin.jpg" alt="Tokyo Ghoul" class="movie-poster">
+                    <div class="movie-overlay">
+                        <i class="fas fa-external-link-alt"></i>
+                        <span>Watch Now</span>
+                    </div>
+                </div>
+                <div class="movie-info">
+                    <h3>Dress up Darling</h3>
+                </div>
+            </a>
+
+        </div>
+    </section>
+    <!-- Footer -->
+<footer>
+    <div class="footer-content">
+        <div class="footer-logo">
+        </div>
+        <div class="footer-links">
+            <a href="#welcome">Home</a>
+            <a href="#about">About</a>
+            <a href="#hobbies">Hobbies</a>
+            <a href="#goals">Goals</a>
+            <a href="#movies">Movies</a>
+        </div>
+        <div class="legal-links">
+            <a href="privacy-policy.html">Privacy Policy</a>
+            <a href="terms-of-service.html">Terms of Service</a>
+            <a href="accessibility.html">Accessibility</a>
+        </div>
+        <div class="social-links">
+            <a href="https://www.facebook.com/share/1DofvUVrKB/" target="_blank"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://instagram.com/yourprofile" target="_blank"><i class="fab fa-instagram"></i></a>
+            <a href="https://www.tiktok.com/@dreilezzz?is_from_webapp=1&sender_device=pc" target="_blank"><i class="fab fa-tiktok"></i></a>
+            <a href="tel:09629321436"><i class="fas fa-phone"></i></a>
+        </div>
+        <div class="copyright">
+            <p>&copy; 2026 | My Personal Website | Cabusca</p>
+        </div>
+    </div>
+</footer>
+
+
+
+
+
+
+    <script>
+        // Create animated stars background
+        const starsContainer = document.getElementById('stars');
+        for (let i = 0; i < 100; i++) {
+            const star = document.createElement('div');
+            star.className = 'star';
+            star.style.left = Math.random() * 100 + '%';
+            star.style.top = Math.random() * 100 + '%';
+            star.style.animationDelay = Math.random() * 3 + 's';
+            starsContainer.appendChild(star);
+        }
+
+        // Scroll animation observer
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.fade-in').forEach(el => {
+            observer.observe(el);
+        });
+    </script>
+</body>
+</html>
